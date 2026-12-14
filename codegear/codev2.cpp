@@ -17,14 +17,14 @@
 XboxSeriesXControllerESP32_asukiaaa::Core xboxController;
 
 // Canal A (Motor 1)
-const int ENA = 13;  // Fio cinza
-const int IN1 = 12;  // Fio roxo
-const int IN2 = 14;  // Fio azul
+const int ENA = 14;
+const int IN1 = 27;
+const int IN2 = 26;
 
 // Canal B (Motor 2)
-const int IN3 = 27;  // Fio verde
-const int IN4 = 26;  // Fio amarelo
-const int ENB = 25;  // Fio laranja
+const int IN3 = 25;
+const int IN4 = 33;
+const int ENB = 32;
 
 const bool INVERTER_Y = true;  // "Cima" normalmente retorna valor baixo
 const bool INVERTER_X = false; // Mude para true se as curvas ficarem invertidas
