@@ -19,12 +19,12 @@ XboxSeriesXControllerESP32_asukiaaa::Core xboxController;
 
 // Canal A (Motor 1)
 const int ENA = 14;
-const int IN1 = 27;
-const int IN2 = 26;
+const int IN1 = 26;
+const int IN2 = 27;
 
 // Canal B (Motor 2)
-const int IN3 = 25;
-const int IN4 = 33;
+const int IN3 = 33;
+const int IN4 = 25;
 const int ENB = 32;
 
 const bool INVERTER_X = false;     // Mude para true se as curvas ficarem invertidas
